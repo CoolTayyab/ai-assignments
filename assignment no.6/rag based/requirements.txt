@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+pytesseract
+pillow
+chromadb
+sentence-transformers
+openai
+python-dotenv
